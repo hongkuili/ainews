@@ -1,6 +1,7 @@
 theme: jekyll-theme-cayman
-title: Horizon Daily
-description: AI-curated daily digest of tech and research news
+title: AI 新闻雷达
+description: AI 驱动的每日中文新闻速递
+lang: zh-CN
 baseurl: "/ainews" # the subpath of your site, e.g. /blog
 url: "https://hongkuili.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 
